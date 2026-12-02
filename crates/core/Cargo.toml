@@ -1,0 +1,20 @@
+[package]
+name = "compresspdf-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+fast_image_resize = "6.2.0"
+flate2.workspace = true
+hayro-ccitt = "0.5.0"
+hayro-jbig2 = "0.4.0"
+hayro-jpeg2000 = "0.5.0"
+image.workspace = true
+jpeg-encoder = "0.7.1"
+lopdf.workspace = true
+rayon.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+zip.workspace = true
+zopfli = "0.8.4"
